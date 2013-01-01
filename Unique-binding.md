@@ -12,4 +12,4 @@ The unique binding extends the host editor with an _isValid_ function that retur
 
 ## Opened Issues
 
-Track axel-cut, axel-pasted and axel-removed events : see AXEL ['event' filter](https://github.com/ssire/axel/wiki/The-%27event%27-filter to dynamically maintain the uniqueness constraint.
+Track axel-cut, axel-pasted and axel-removed events : see [AXEL 'event' filter](https://github.com/ssire/axel/wiki/The-%27event%27-filter) to dynamically maintain the uniqueness constraint.
