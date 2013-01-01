@@ -25,3 +25,26 @@ If you are using some filters or plugins that require JQuery UI (e.g. the 'date'
     <script src="path/to/jquery/js/jquery-ui-1.8.18.custom.min.js">//</script>
 
 If you are using the `photo` plugin from AXEL distribution, also note that you must also define an extra `finishTransmission` function and include some specific CSS rules, see the specific ['photo' plugin HOWTO](http://ssire.github.com/axel/docs/howto-photo-plugin.html).
+
+## Minimalistic (self-transformed) editable document
+
+    <!DOCTYPE html>
+
+    <html lang="en" xmlns="http://www.w3.org/1999/xhtml" xmlns:xt="http://ns.inria.org/xtiger" xml:lang="en">
+      <head>                  
+        <!-- css -->
+        <link href="{path/to/axel}/axel.css" rel="stylesheet" type="text/css"></link>
+        <!-- js -->
+        <script src="{path/to/3rd-part}/jquery/js/jquery-1.7.1.min.js">//</script>
+        <script src="{path/to//axel}/axel.js">//</script>
+        <script data-bundles-path="{path/to/axel}/bundles" src="{path/to}/axel-forms.js">//</script>
+    
+        <xt:head version="1.1" templateVersion="1.0" label="TestCase">
+        </xt:head>
+      </head>
+      <body id="editor" data-template="#">
+        <p><xt:use types="text" label="Test">click to edit some content</xt:use></p>
+      </body>
+    </html>
+
+
