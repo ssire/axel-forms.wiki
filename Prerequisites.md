@@ -24,4 +24,4 @@ If you are using some filters or plugins that require JQuery UI (e.g. the 'date'
     <link href="path/to/jquery/css/ui-lightness/jquery-ui-1.8.18.custom.css" rel="stylesheet" type="text/css"></link>
     <script src="path/to/jquery/js/jquery-ui-1.8.18.custom.min.js">//</script>
 
-If you are using the `photo` plugin from AXEL distribution, also note that you must also define an extra `finishTransmission` function, see the specific ['photo' plugin HOWTO](http://ssire.github.com/axel/docs/howto-photo-plugin.html).
+If you are using the `photo` plugin from AXEL distribution, also note that you must also define an extra `finishTransmission` function and include some specific CSS rules, see the specific ['photo' plugin HOWTO](http://ssire.github.com/axel/docs/howto-photo-plugin.html).
