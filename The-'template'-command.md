@@ -23,6 +23,8 @@ Special syntax for in-place transformation of the full document :
 
 the syntax above transforms the content of the `<body>` element into an editor. Of course it only works if the document is an XTiger XML template. This only works on the `<body>` host element (see issue below _multiple editors inside a page_).
 
+**Host element identifier** : you must set an `id` attribute on the host element, it will be used to target the generated editor into other AXEL-FORMS commands.
+
 Issues
 ------
 
