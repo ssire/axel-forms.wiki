@@ -23,7 +23,7 @@ AXEL and AXEL-FORMS together allow to create _form-based_ user interfaces. They 
 ### Primitive editors (`types="plugin"`)
 
 * 'choice' : native HTML select / option field for forms
-* 'input' : native HTML input field for forms (input, checkbox, radio button)
+* [['input' binding|The-'input'-plugin]] : native HTML input field for forms (input, checkbox, radio button)
 
 ### Bindings (`data-binding="name"`) 
 
