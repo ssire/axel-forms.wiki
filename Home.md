@@ -69,7 +69,7 @@ Commands that create an editor :
 
 Commands that apply to an editor : 
 
-* 'save' : create a button to save an editor's content to a server with XHR
+*  [['save'|The-'save'-command]] : create a button to save an editor's content to a server with XHR
 * 'submit' : classical form submission with an editor's content
 * validate' : create a button to validate an editor's content (in conjunction with the use of bindings for validation)
 * 'reset' : create a button to reset an editor's content to start editing a new document
