@@ -11,13 +11,10 @@ The `data-target` attribute is the identifier of an editor generated with the ['
 
 Serialized data is sent to the URL pointed to by the `data-src` attribute of the target editor if present, or by the optional `data-src` attribute of the host element otherwise (e.g. `button`).
 
-Notes
+Note
 ----
 
 The 'save' command is to AXEL-FORMS what the [XForms submission element](http://www.w3.org/TR/xforms/#submit) is to XForms.
-
-The 'save' command uses an AJAX call to submit data to the server, if you prefer traditional HTML form submission you may prefer to use the `submit` command.
-
 
 AJAX protocol
 ------
@@ -57,5 +54,27 @@ Optional `data-transaction` attribute
 
 To be documented
 
+Server-side reception of submitted
+----
+
+The 'save' command uses an AJAX call to submit data to the server, if you prefer traditional HTML form submission you may prefer to use the `submit` command. Basically it does :
+
+    $.ajax({
+      url : url,
+      type : method,
+      data : data,
+      dataType : 'xml',
+      cache : false,
+      timeout : 10000,
+      contentType : "application/xml; charset=UTF-8",
+      success : $.proxy(saveSuccessCb, this),
+      error : $.proxy(saveErrorCb, this)
+      });
+
+Reading the data depends of your server-side development framework.
+
+For eXist-DB you can read the data with:
+
+    request:get-data()
 
 
