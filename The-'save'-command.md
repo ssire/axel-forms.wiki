@@ -54,10 +54,10 @@ Optional `data-transaction` attribute
 
 To be documented
 
-Server-side reception of submitted
+Server-side reception of submitted data
 ----
 
-The 'save' command uses an AJAX call to submit data to the server, if you prefer traditional HTML form submission you may prefer to use the `submit` command. Basically it does :
+The 'save' command uses an AJAX call to send the data serialized from the editor to the server, if you prefer traditional HTML form submission you may prefer to use the `submit` command. Basically it does :
 
     $.ajax({
       url : url,
