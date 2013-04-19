@@ -12,6 +12,10 @@ AXEL and AXEL-FORMS together allow to create _form-based_ user interfaces. They 
 ### Current planning ([[latest version|http://ssire.github.com/axel-forms/]] number in bold)
 
 * **0.1** : initial public preview
+* create documentation templates for all bindings / commands
+* support for multiple editors on the same page
+  * through multiple `data-template="url"` or `data-template="#"` instructions for editors created after page rendering
+  * with a new `data-command="edit"` command to create an _edit_ button, its `data-edit-target` referring to a _data-template_ that would be delayed until the button is clicked (issue: how and where to display local Save / Cancel / Preview commands ?)
 
 ### Proposals
 
@@ -20,6 +24,7 @@ AXEL and AXEL-FORMS together allow to create _form-based_ user interfaces. They 
 * 'list' plugin compatible with 'prefill' and 'autocomplete' filters (redundant with improved 'select' plugin in AXEL 1.3.y ?)
 * [['import' binding|Transclusion]] to retrieve record data associated with a key from a database and fill some target group of fields with that data (e.g. selecting a contact person and filling its first name, last name and company)
 * 'transform' command : applies an XSLT transformation to the editor's content and show the result to the user 
+* `data-binding="sum"` to dynamically display a sum of several fields
 
 ## AXEL-FORMS components overview
 
