@@ -13,12 +13,12 @@ AXEL and AXEL-FORMS together allow to create _form-based_ user interfaces. They 
 
 * **0.1** : initial public preview
 * create documentation templates for all bindings / commands
-* support for multiple editors on the same page
-  * through multiple `data-template="url"` or `data-template="#"` instructions for editors created after page rendering
-  * with a new `data-command="edit"` command to create an _edit_ button, its `data-edit-target` referring to a _data-template_ that would be delayed until the button is clicked (issue: how and where to display local Save / Cancel / Preview commands ?)
 
 ### Proposals
 
+* support for multiple editors on the same page
+  * through multiple `data-template="url"` or `data-template="#"` instructions for editors created after page rendering
+  * with a new `data-command="edit"` command to create an _edit_ button, its `data-edit-target` referring to a _data-template_ that would be delayed until the button is clicked (issue: how and where to display local Save / Cancel / Preview commands ?)
 * rename 'condition' binding into 'switch' binding 
 * rename _name_ parameter of 'input' plugin into _set_
 * 'list' plugin compatible with 'prefill' and 'autocomplete' filters (redundant with improved 'select' plugin in AXEL 1.3.y ?)
