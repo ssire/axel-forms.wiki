@@ -12,6 +12,8 @@ AXEL and AXEL-FORMS together allow to create _form-based_ user interfaces. They 
 ### Current planning ([[latest version|http://ssire.github.com/axel-forms/]] number in bold)
 
 * **0.1** : initial public preview
+* **0.2** : finalize `$axel.command` and `$axel.binding` APIs and compatibility with `$axel` wrapped set 
+* ? : integration with AXEL (to maintain a single project)
 * create documentation templates for all bindings / commands
 
 ### Proposals
@@ -61,10 +63,9 @@ Bindings for validation :
 
 **Synopsis** 
 
-    <div id="editor" data-template="_some template url_">
-    </div>
+    <div id="editor" data-command="transform" data-template="{some template url}"></div>
     ...
-    <button data-command="name" data-target="editor" data-_parameter_="value">Name</button>
+    <button data-command="{name}" data-target="{editor}" data-{parameter}="value">Name</button>
     
 Try the [demonstration editor](http://ssire.github.com/axel-forms/editor/editor.xhtml) to test these commands and get some examples of use.
 
