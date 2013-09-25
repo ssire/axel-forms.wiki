@@ -70,7 +70,7 @@ Try the [demonstration editor](http://ssire.github.com/axel-forms/editor/editor.
 
 Commands that create an editor :
 
-* [['template'|The-'template'-command]] : in-place loading and transformation of an XTiger XML template (to create an editor)
+* [['transform'|The-'transform'-command]] : in-place loading and transformation of an XTiger XML template (to create an editor)
 
 Commands that apply to an editor : 
 
