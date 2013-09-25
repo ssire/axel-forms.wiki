@@ -1,11 +1,11 @@
-AXEL-FORMS is a set of Javascript extensions to [AXEL](https://github.com/ssire/axel/wiki). It defines plugins and filters to create **form controls**, a binding mechanism to set **dynamical authoring constraints** and a command mechanism to ** create editor(s) and action buttons** inside a web page. The former two are defined within the following modules :
+AXEL-FORMS is a set of Javascript extensions to [AXEL](https://github.com/ssire/axel/wiki). It defines plugins and filters to create **form controls**, a binding mechanism to set **dynamical authoring constraints** and a command mechanism to **create editor(s) and action buttons** inside a web page. The former two are defined within the following modules :
 
 * $axel.binding : binding classes to set dynamic authoring constraints on documents
 * $axel.command : command classes to easily create editors with command buttons (e.g. "Save")
 
 Read the [[prerequisites|Prerequisites]] page to learn how to include AXEL and AXEL-FORMS into a page.
 
-AXEL and AXEL-FORMS together allow to create _form-based_ user interfaces. They offer an alternative to XForms.
+> AXEL and AXEL-FORMS together allow to create _form-based_ user interfaces. They offer an alternative to XForms.
 
 ## AXEL-FORMS Roadmap
 
