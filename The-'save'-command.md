@@ -7,7 +7,7 @@ Generic use :
 
 The 'save' command serializes the XML data contained inside an editor and submit it with an AJAX POST method call to a server using an `"application/xml; charset=UTF-8"` content type. The `save` command triggers itself on 'click' events on its host element. 
 
-The `data-target` attribute is the identifier of an editor generated with the ['template' command](The%20'template'%20command).
+The `data-target` attribute is the identifier of an editor generated with the ['transform' command](The%20'transform'%20command).
 
 Serialized data is sent to the URL pointed to by the `data-src` attribute of the target editor if present, or by the optional `data-src` attribute of the host element otherwise (e.g. `button`).
 
