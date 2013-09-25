@@ -5,7 +5,7 @@ AXEL-FORMS is a set of Javascript extensions to [AXEL](https://github.com/ssire/
 
 Read the [[prerequisites|Prerequisites]] page to learn how to include AXEL and AXEL-FORMS into a page.
 
-> AXEL and AXEL-FORMS together allow to create _form-based_ user interfaces. They offer an alternative to XForms.
+> AXEL and AXEL-FORMS together allow to create _form-based_ user interfaces. They offer an alternative to XForms
 
 ## AXEL-FORMS Roadmap
 
@@ -33,8 +33,8 @@ Read the [[prerequisites|Prerequisites]] page to learn how to include AXEL and A
 
 ### Filters
 
-* 'select2' (filter of 'choice' plugin) : adaptation of [Igor Vaynberg select box](http://ivaynberg.github.com/select2/)
-* [['autofill' filter|Transclusion]] (filter of 'choice' plugin) : dynamical loading of XML content into a target document section based on user's current choice
+* 'select2' (filter of 'choice' plugin) : adaptation of [Igor Vaynberg select box](http://ivaynberg.github.com/select2/) for multiple choice selection with type ahead functionality
+* [['autofill'|Transclusion]] (filter of 'choice' plugin) : dynamical loading of XML content into a target document section based on user's current choice
 
 ### Bindings (`data-binding="name"`) 
 
