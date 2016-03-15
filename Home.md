@@ -28,7 +28,7 @@ Read the [[prerequisites|Prerequisites]] page to learn how to include AXEL and A
 ### Primitive editors (`types="plugin"`)
 
 * 'choice' : native HTML select / option field for forms (or radio button / checkbox with _full_ appearance)
-* [['input' binding|The-'input'-plugin]] : native HTML input field for forms (input, checkbox, radio button)
+* [['input' plugin|The-'input'-plugin]] : native HTML input field for forms (input, checkbox, radio button)
 * 'html' : read-only HTML blob insertion (useful in templates for displaying read-only XML content)
 
 ### Filters
